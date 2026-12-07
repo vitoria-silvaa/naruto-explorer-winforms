@@ -1,0 +1,744 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5B10A676-0BE1-44C9-9E4C-D5B6CCE5458B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Vitoria_Naruto</RootNamespace>
+    <AssemblyName>Vitoria-Naruto</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="SplashScreenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashScreenForm.Designer.cs">
+      <DependentUpon>SplashScreenForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IntroForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IntroForm.Designer.cs">
+      <DependentUpon>IntroForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EndingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EndingForm.Designer.cs">
+      <DependentUpon>EndingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExplorerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExplorerForm.Designer.cs">
+      <DependentUpon>ExplorerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="SplashScreenForm.resx">
+      <DependentUpon>SplashScreenForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IntroForm.resx">
+      <DependentUpon>IntroForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EndingForm.resx">
+      <DependentUpon>EndingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExplorerForm.resx">
+      <DependentUpon>ExplorerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inicial.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\selectmodo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\historia.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\batalha.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\savsita.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\itachiperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugoperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karinperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobiperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hiruperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasukeperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigeperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folha.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\semaldeia.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nevoa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AMATERASU.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nevoa1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\invocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\seminvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobiinvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochiinvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hirureimacaco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasusukeinvocao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\manga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugomanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karinmanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobimanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochimanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hirumanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasusukemanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigetsumanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boladifogo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\genjustu.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\susanoo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugoo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugoselo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugotrasn.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jugotree.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karinbite.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karincorpoacorpo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karinforca.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\karinsensor.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobidezcaldas.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobiestempo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobikamui.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tobizetsu.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochicobra.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochiedotensei.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochiregeneracao.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orochiselo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hirugragao.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hirukaton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hiruseila.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sarulama.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasukeagutsuchi.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasukeamaterasu.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasukechidori.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sasukesusanoo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigetsuagua.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigetsukatana.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigetsutec.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suigetsutectwo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naruvspain.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinataoche.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinatapunhosuave.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinataragao.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinatatrigamas.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jiraiyamodosannin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jiraiyayomi.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jirayakaton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jirayasapos.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashidoton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashikamui.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashiraikiri.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashisuiton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanangel.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanbushin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanmilpapel.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanshikigami.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutobushin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutorasengan.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutorasenshuriken.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutosennin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\painchibaku.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paindeva.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\painpreta.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\painshinra.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chuva.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinataperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jirayaperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashiperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashiperfil1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanperfil1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutoperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\painperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinatamanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jirayamanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashimanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\konanmanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutomanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\painmanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jirayainvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kakashiinvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\narutoinvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paininvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguy.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyamanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyainvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madarainvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madarainvocacao1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madaramanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakurainvocacao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakuramanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyabyakugan.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyalalla.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyaotsuki.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyatatata.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakurabyakugou.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakuraforca.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakuraforce.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakuramed.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madarakaton.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madaralimbo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madarasukuyomi.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madarasusano.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsuarama.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsucamuflagem.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsurepartindo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsutatata.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsumanga.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kaguyaperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\madaraperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sakuraperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zetsuperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\obitoperfil.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\irukaperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramaperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushinaperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatoperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gaaraperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kabutoperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\killerperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shikamaruperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\yamatoperfil.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ikuratdtela.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\irukagrito.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\irukakids.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\irukasorrindo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramaamarela.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramabijudama.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramachakra.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramachakra1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramagrito.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushina3.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushinadamantinas.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushinapower.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushinaselamaneto.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatofushin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatohashin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatohirashin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatoluz.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paisdonaru.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ikuratdtela1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatomanga.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minatoinvocacao.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kushinamanga.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\irukamanga.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kuramaamarela1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="musicas\abertura.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\abertura1.mp4">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\invadpain.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\kaguyatheme.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\paidonaruto.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\quartagrrninja.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="musicas\savsitachi.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\final1.gif" />
+    <Content Include="Resources\gaarachuva.gif" />
+    <None Include="Resources\yamatoselo1.gif" />
+    <None Include="Resources\gaarachuva1.gif" />
+    <Content Include="Resources\gaaraescudo.gif" />
+    <None Include="Resources\gaaraescudo1.gif" />
+    <Content Include="Resources\gaaralevant.gif" />
+    <None Include="Resources\gaaralevant1.gif" />
+    <None Include="Resources\gaaramanga1.png" />
+    <Content Include="Resources\gaaraseila.gif" />
+    <None Include="Resources\gaaraseila1.gif" />
+    <Content Include="Resources\guerran1.gif" />
+    <None Include="Resources\guerran11.gif" />
+    <None Include="Resources\iniciar1.png" />
+    <None Include="Resources\inicios.gif" />
+    <Content Include="Resources\kabutocobra.gif" />
+    <None Include="Resources\kabutocobra1.gif" />
+    <Content Include="Resources\kabutoedotensei.gif" />
+    <None Include="Resources\kabutoinvocacao1.png" />
+    <None Include="Resources\kabutoedotensei1.gif" />
+    <Content Include="Resources\kabutomanga.png" />
+    <None Include="Resources\kabutomanga1.png" />
+    <Content Include="Resources\kabutomed.gif" />
+    <None Include="Resources\kabutomed1.gif" />
+    <Content Include="Resources\kabutosupremo.gif" />
+    <None Include="Resources\kabutosupremo1.gif" />
+    <Content Include="Resources\kankujrotecnegra.gif" />
+    <None Include="Resources\kankujrotecnegra1.gif" />
+    <Content Include="Resources\kankuroabracodmorte.gif" />
+    <None Include="Resources\kankuroabracodmorte1.gif" />
+    <Content Include="Resources\kankurocostal.gif" />
+    <None Include="Resources\kankurocostal1.gif" />
+    <Content Include="Resources\kankuroinvocacao.png" />
+    <None Include="Resources\kankuroinvocacao1.png" />
+    <Content Include="Resources\kankuromanga.png" />
+    <None Include="Resources\kankuromanga1.png" />
+    <Content Include="Resources\kankuromarione.gif" />
+    <None Include="Resources\kankuromarione1.gif" />
+    <Content Include="Resources\kankuroperfil.png" />
+    <None Include="Resources\kankuroperfil1.png" />
+    <Content Include="Resources\killerbbiju.gif" />
+    <None Include="Resources\killerbbiju1.gif" />
+    <Content Include="Resources\killerbeeinvocacao.png" />
+    <None Include="Resources\killerbeeinvocacao1.png" />
+    <Content Include="Resources\killerbeemanga.png" />
+    <None Include="Resources\killerbeemanga1.png" />
+    <Content Include="Resources\killerbmanto.gif" />
+    <None Include="Resources\killerbmanto1.gif" />
+    <Content Include="Resources\killerbtaijutso.gif" />
+    <None Include="Resources\killerbtaijutso1.gif" />
+    <Content Include="Resources\killersamehada.gif" />
+    <None Include="Resources\killersamehada1.gif" />
+    <None Include="Resources\kuramamanga.png" />
+    <None Include="Resources\kuramaALDEIA.png" />
+    <None Include="Resources\kuramainvocacao.png" />
+    <Content Include="Resources\nuvem.png" />
+    <None Include="Resources\nuvem1.png" />
+    <Content Include="Resources\shikainochikacho.gif" />
+    <None Include="Resources\shikainochikacho1.gif" />
+    <Content Include="Resources\shikamaru1.gif" />
+    <None Include="Resources\shikamaru11.gif" />
+    <Content Include="Resources\shikamaruexpan.gif" />
+    <None Include="Resources\shikamaruexpan1.gif" />
+    <Content Include="Resources\shikamarumanga.png" />
+    <None Include="Resources\shikamarumanga1.png" />
+    <Content Include="Resources\shikamarusombra.gif" />
+    <None Include="Resources\shikamarusombra1.gif" />
+    <Content Include="Resources\yamatobarreira.gif" />
+    <None Include="Resources\yamatobarreira1.gif" />
+    <Content Include="Resources\yamatoconstruir.gif" />
+    <None Include="Resources\yamatoconstruir1.gif" />
+    <Content Include="Resources\yamatomanga.png" />
+    <None Include="Resources\yamatomanga1.png" />
+    <Content Include="Resources\yamatomao.gif" />
+    <None Include="Resources\yamatomao1.gif" />
+    <Content Include="Resources\yamatoselo.gif" />
+    <None Include="Resources\kabutoinvocacao.png" />
+    <None Include="Resources\gaaramanga.png" />
+    <None Include="Resources\gaarainvocacao.png" />
+    <None Include="Resources\areia.png" />
+    <None Include="Resources\abertura2.gif" />
+    <None Include="Resources\iniciar.png" />
+    <None Include="Resources\sair.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
