@@ -1,0 +1,775 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="karinforca" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karinforca.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutoinvocacao1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutoinvocacao1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasukeperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasukeperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigetsukatana" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigetsukatana.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaramanga1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaramanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jirayainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jirayainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatohirashin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatohirashin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaralevant" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaralevant1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyamanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikamaruperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikamaruperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatomanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatomanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobikamui" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobikamui.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashiperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashiperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsutatata" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsutatata.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanmilpapel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanmilpapel.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochimanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochimanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyaotsuki" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyaotsuki.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatohashin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatohashin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="karinperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karinperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakuramanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakuramanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochiedotensei" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochiedotensei.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="naruvspain" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\naruvspain.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigeperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigeperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakurabyakugou" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakurabyakugou.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutoedotensei" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutoedotensei1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutorasenshuriken" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutorasenshuriken.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinataragao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinataragao.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushinamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushinamanga.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="manga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\manga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinatapunhosuave" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinatapunhosuave.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="painchibaku" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\painchibaku.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashiinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashiinvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanangel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanangel.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutobushin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutobushin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatoperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hiruseila" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hiruseila.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="karinsensor" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karinsensor.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerbtaijutso" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerbtaijutso1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikamaru1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikamaru11.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="abertura2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\abertura2.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutoinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutoinvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugoselo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugoselo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankujrotecnegra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankujrotecnegra1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugotree" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugotree.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatobarreira" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatobarreira1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramaamarela" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramaamarela.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="selectmodo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\selectmodo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="batalha" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\batalha.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jirayasapos" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jirayasapos.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyaperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyaperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="semaldeia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\semaldeia.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jirayamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jirayamanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankuroperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankuroperfil1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="susanoo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\susanoo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankuromanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankuromanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hirugragao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hirugragao.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobidezcaldas" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobidezcaldas.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasusukeinvocao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasusukeinvocao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanmanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanmanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochiregeneracao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochiregeneracao.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaarachuva" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaarachuva1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iniciar1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\iniciar1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinatatrigamas" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinatatrigamas.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="obitoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\obitoperfil.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatoperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigetsutec" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigetsutec.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="savsita" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\savsita.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hiruperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hiruperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madarainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madarainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="karincorpoacorpo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karincorpoacorpo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="irukagrito" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\irukagrito.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iniciar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\iniciar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutoinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutoinvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigetsumanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigetsumanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyalalla" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyalalla.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatoluz" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatoluz.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="boladifogo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\boladifogo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="painshinra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\painshinra.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jirayaperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jirayaperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankuromarione" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankuromarione1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramachakra1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramachakra1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanshikigami" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanshikigami.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsucamuflagem" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsucamuflagem.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jiraiyayomi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jiraiyayomi.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatoinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatoinvocacao.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakurainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakurainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="areia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\areia.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutorasengan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutorasengan.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaraescudo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaraescudo1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sarulama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sarulama.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguy.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutocobra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutocobra1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutoperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobiestempo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobiestempo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikamarusombra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikamarusombra1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerbeeinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerbeeinvocacao1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashimanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashimanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="AMATERASU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\AMATERASU.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hirukaton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hirukaton.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="irukamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\irukamanga.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushinadamantinas" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushinadamantinas.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="folha" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\folha.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankurocostal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankurocostal1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikamarumanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikamarumanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="inicial" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\inicial.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankuroinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankuroinvocacao1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="painpreta" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\painpreta.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashiraikiri" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashiraikiri.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigetsuagua" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigetsuagua.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugomanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugomanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushinapower" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushinapower.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="historia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\historia.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashikamui" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashikamui.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hirumanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hirumanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madaraperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madaraperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinataoche" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinataoche.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramaALDEIA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramaALDEIA.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sair" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sair.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutomed" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutomed1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killersamehada" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killersamehada1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutoperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jirayakaton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jirayakaton.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaraseila" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaraseila1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madarasukuyomi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madarasukuyomi.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramabijudama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramabijudama.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikuratdtela1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikuratdtela1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="irukaperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\irukaperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikainochikacho" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikainochikacho1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushinaselamaneto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushinaselamaneto.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaramanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaramanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerbmanto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerbmanto1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakuraforca" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakuraforca.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsuarama" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsuarama.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="karinmanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karinmanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="paininvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\paininvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobizetsu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobizetsu.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochiinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochiinvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="chuva" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chuva.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kankuroabracodmorte" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kankuroabracodmorte1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugoperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugoperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsurepartindo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsurepartindo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="seminvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\seminvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="paisdonaru" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\paisdonaru.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jiraiyamodosannin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jiraiyamodosannin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramaperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramaperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushinaperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushinaperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochiselo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochiselo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugoo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugoo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobiinvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobiinvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="irukakids" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\irukakids.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="jugotrasn" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\jugotrasn.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashidoton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashidoton.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="itachiperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\itachiperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramamanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutomanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutomanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatoconstruir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatoconstruir1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakuramed" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakuramed.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasukeamaterasu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasukeamaterasu.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakuraforce" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakuraforce.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaaraperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaaraperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madarakaton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madarakaton.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suigetsutectwo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suigetsutectwo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="painmanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\painmanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyatatata" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyatatata.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madarasusano" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madarasusano.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nuvem" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\nuvem1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kushina3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kushina3.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasusukemanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasusukemanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasukechidori" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasukechidori.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerbeemanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerbeemanga1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ikuratdtela" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ikuratdtela.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramachakra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramachakra.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kaguyabyakugan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kaguyabyakugan.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobimanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobimanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sakuraperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sakuraperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="orochicobra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\orochicobra.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashisuiton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashisuiton.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="invocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\invocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hirureimacaco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hirureimacaco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutosennin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutosennin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tobiperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tobiperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasukesusanoo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasukesusanoo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinataperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinataperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanbushin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanbushin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sasukeagutsuchi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sasukeagutsuchi.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nevoa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\nevoa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatofushin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatofushin.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="konanperfil1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\konanperfil1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsuperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsuperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guerran1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\guerran11.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatomao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatomao1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="narutomanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\narutomanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shikamaruexpan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shikamaruexpan1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madaramanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madaramanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="karinbite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\karinbite.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="yamatoselo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\yamatoselo1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kabutosupremo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kabutosupremo1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="final1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\final1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="zetsumanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\zetsumanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kakashiperfil1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kakashiperfil1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hinatamanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hinatamanga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramagrito" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramagrito.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="genjustu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\genjustu.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="irukasorrindo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\irukasorrindo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nevoa1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\nevoa1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="paindeva" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\paindeva.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madarainvocacao1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madarainvocacao1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gaarainvocacao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gaarainvocacao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kuramaamarela1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kuramaamarela1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="minatomanga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\minatomanga.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="painperfil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\painperfil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="killerbbiju" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\killerbbiju1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="madaralimbo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\madaralimbo.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="inicios" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\inicios.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

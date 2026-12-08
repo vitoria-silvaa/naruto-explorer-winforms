@@ -4,6 +4,22 @@ Aplicação desktop interativa desenvolvida em C# e Windows Forms
 durante o curso técnico em Desenvolvimento de Sistemas na
 ETEC Jardim Ângela.
 
+## Demonstração
+
+### Interface principal
+
+Exploração de personagens, arcos narrativos,
+características e habilidades.
+
+![Interface principal](docs/screenshots/habilidades.png)
+
+### Outras telas
+
+| Tela inicial | Consulta de personagens |
+| --- | --- |
+| ![Tela inicial](docs/screenshots/inicio.png) | ![Personagens](docs/screenshots/personagem.png) |
+
+
 ## Sobre o projeto
 
 O Naruto Explorer permite explorar personagens, habilidades
@@ -69,16 +85,16 @@ Desenvolvimento da aplicação acadêmica original.
 - Windows Media Player e componentes COM.
 - Recursos e configurações necessários à compilação.
 
-## Disponibilidade
+## Como executar
 
-Este repositório disponibiliza o código-fonte para análise
-técnica e apresentação de portfólio.
+1. Clone este repositorio.
+2. Abra o arquivo `Vitoria-Naruto.sln` no Visual Studio.
+3. Verifique os requisitos e as dependencias.
+4. Compile a solucao com `Ctrl + Shift + B`.
+5. Execute a aplicacao pressionando `F5`.
 
-Os recursos multimídia, arquivos RESX e configurações locais
-não acompanham esta versão pública. Por isso, a compilação
-depende da restauração desses arquivos.
-
-A versão local completa foi compilada e testada pela autora.
+Os recursos necessarios a aplicacao acompanham o projeto.
+A versao original foi desenvolvida em 2024 e aprimorada em 2026.
 
 ## Autora
 
@@ -88,8 +104,11 @@ GitHub: https://github.com/vitoria-silvaa
 
 ## Direitos autorais
 
-Projeto acadêmico, independente e não oficial.
+Projeto academico, independente e nao oficial,
+desenvolvido para fins educacionais e de portfolio.
 
-Naruto e seus elementos pertencem aos respectivos titulares
-de direitos autorais. Os recursos multimídia de terceiros
-não são distribuídos neste repositório.
+Naruto, seus personagens, imagens, animacoes,
+musicas e videos pertencem aos respectivos titulares.
+
+A autoria do codigo-fonte e do desenvolvimento
+da aplicacao pertence a autora do projeto.
